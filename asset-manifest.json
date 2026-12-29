@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/session-and-break-timer/static/css/main.04ae56a8.css",
+    "main.js": "/session-and-break-timer/static/js/main.fc8070e0.js",
+    "index.html": "/session-and-break-timer/index.html",
+    "main.04ae56a8.css.map": "/session-and-break-timer/static/css/main.04ae56a8.css.map",
+    "main.fc8070e0.js.map": "/session-and-break-timer/static/js/main.fc8070e0.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.04ae56a8.css",
+    "static/js/main.fc8070e0.js"
+  ]
+}
