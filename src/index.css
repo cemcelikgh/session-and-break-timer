@@ -4,17 +4,23 @@
   box-sizing: border-box;
 }
 
+html {
+  height: 100%;
+}
+
 body {
+  height: 100%;
+  padding-top: max(calc(50vh - 250px), 0px);
   color: white;
   background-color: #3366cc;
   line-height: 1.5rem;
   overflow: hidden;
 }
 
-#clock {
+#timer {
   width: 500px;
   height: 500px;
-  margin: max(calc(50vh - 250px), 0px) auto 0;
+  margin: 0 auto;
   display: flex;
   flex-direction: column;
   justify-content: center;
