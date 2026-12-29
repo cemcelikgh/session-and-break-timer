@@ -163,7 +163,7 @@ function App() {
       <audio
         id='beep'
         ref={beepRef}
-        src='/assets/BeepSound.wav'
+        src={`${process.env.PUBLIC_URL}/assets/BeepSound.wav`}
         preload="auto"
       />
     </>
